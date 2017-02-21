@@ -6,14 +6,15 @@ This repository is practice and study for Django Web Framework.
 # Environments of Development
 
   - Eclipse Java Neon + PyDev 5.5.0
-  - Python 2.7
+  - Python 2.7.13
   - Django 1.10.5
   - DB Browser for SQLite
 
 
 # Getting Started
-1. Install Django Library
+1. Install Django, pytz Library
 ``pip install django``
+``pip install pytz``
 
 2. Create Django Project
   - (CLI)
