@@ -1,0 +1,29 @@
+# Overview
+[![](https://c1.staticflickr.com/4/3763/32206996163_2ed4667f19_m.jpg)](https://www.djangoproject.com/)
+
+This repository is practice and study for Django Web Framework.
+
+# Environments of Development
+
+  - Eclipse Java Neon + PyDev 5.5.0
+  - Python 2.7
+  - Django 1.10.5
+  - DB Browser for SQLite
+
+
+# Getting Started
+1. Install Django Library
+``pip install django``
+
+2. Create Django Project
+  - (CLI)
+`` django-admin startproject [project_name]``
+  - (Eclipse) 
+File > New > New Project > PyDev > PyDev Django Project
+
+3. Run !
+
+
+# Reference
+  - Django 를 활용한 쉽고 빠른 웹 개발 파이썬 웹 프로그래밍(실전편), 한빛미디어
+(http://www.yes24.com/24/goods/29331035?scode=032&OzSrank=1)
