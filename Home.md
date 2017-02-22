@@ -10,11 +10,10 @@ This repository is practice and study for Django Web Framework.
   - Django 1.10.5
   - DB Browser for SQLite
 
-
 # Getting Started
-1. Install Django, pytz Library
-``pip install django``
-``pip install pytz``
+1. Install Library and tool ; django, pytz, virtualenv, django-tagging, django-disqus, pillow
+``pip install [package]``
+
 
 2. Create Django Project
   - (CLI)
@@ -23,6 +22,12 @@ This repository is practice and study for Django Web Framework.
 File > New > New Project > PyDev > PyDev Django Project
 
 3. Run !
+
+
+# virtualenv on Eclipse
+- properties > PyDev - PYTHONPATH > interpreter
+- Python Interpreters > New > python.exe in virtualenv..
+![](https://c1.staticflickr.com/4/3845/32925126751_7b4bcf9fec_z.jpg)
 
 
 # Reference
