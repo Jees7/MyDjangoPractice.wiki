@@ -12,8 +12,6 @@ This repository is practice and study for Django Web Framework.
 
 # Getting Started
 1. Install Library and tool ; django, pytz, virtualenv, django-tagging, django-disqus, pillow
-``pip install [package]``
-
 
 2. Create Django Project
   - (CLI)
